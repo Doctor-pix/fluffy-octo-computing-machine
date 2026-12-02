@@ -1,0 +1,23 @@
+{
+  "name": "context-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Контекст — быстрые задачи и передача дел для тех, кто работает за компьютером",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "electron .",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "tasks",
+    "productivity",
+    "electron",
+    "local-first"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
